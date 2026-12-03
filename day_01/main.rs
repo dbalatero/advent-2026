@@ -22,5 +22,9 @@ fn main() {
     sorted.sort_by(|a, b| b.1.cmp(a.1));
 
     let result: i32 = sorted.iter().take(3).map(|item| item.0).product();
-    println!("result: {result}");
+    println!("top 3 result: {result}");
+
+    sorted.reverse();
+    let least_result: i32 = sorted.iter().take(3).map(|item| item.0).product();
+    println!("bottom 3 result: {least_result}");
 }
