@@ -88,6 +88,7 @@ fn main() {
     println!("shitty total: {shitty_total}");
 }
 
+#[cfg(test)]
 mod tests {
     use super::*;
 
